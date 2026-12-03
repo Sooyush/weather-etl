@@ -1,0 +1,55 @@
+{
+  "coord": {
+    "lon": -0.1257,
+    "lat": 51.5085
+  },
+  "weather": [
+    {
+      "id": 500,
+      "main": "Rain",
+      "description": "light rain",
+      "icon": "10n"
+    },
+    {
+      "id": 300,
+      "main": "Drizzle",
+      "description": "light intensity drizzle",
+      "icon": "09n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 9.18,
+    "feels_like": 7.85,
+    "temp_min": 8.34,
+    "temp_max": 10,
+    "pressure": 1031,
+    "humidity": 93,
+    "sea_level": 1031,
+    "grnd_level": 1028
+  },
+  "visibility": 3900,
+  "wind": {
+    "speed": 2.5,
+    "deg": 5,
+    "gust": 9.2
+  },
+  "rain": {
+    "1h": 0.11
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1796277640,
+  "sys": {
+    "type": 2,
+    "id": 2075535,
+    "country": "GB",
+    "sunrise": 1796283991,
+    "sunset": 1796313260
+  },
+  "timezone": 0,
+  "id": 2643743,
+  "name": "London",
+  "cod": 200
+}
