@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": -0.1257,
+    "lat": 51.5085
+  },
+  "weather": [
+    {
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 8.86,
+    "feels_like": 7.09,
+    "temp_min": 7.95,
+    "temp_max": 9.6,
+    "pressure": 1032,
+    "humidity": 86,
+    "sea_level": 1032,
+    "grnd_level": 1029
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 3.09,
+    "deg": 230
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1796751410,
+  "sys": {
+    "type": 2,
+    "id": 2075535,
+    "country": "GB",
+    "sunrise": 1796716364,
+    "sunset": 1796745133
+  },
+  "timezone": 0,
+  "id": 2643743,
+  "name": "London",
+  "cod": 200
+}
