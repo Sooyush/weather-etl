@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 55.3047,
+    "lat": 25.2582
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 19.03,
+    "feels_like": 18.61,
+    "temp_min": 18.14,
+    "temp_max": 19.03,
+    "pressure": 1016,
+    "humidity": 62,
+    "sea_level": 1016,
+    "grnd_level": 1018
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 2.17,
+    "deg": 81,
+    "gust": 3.66
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1797194677,
+  "sys": {
+    "type": 2,
+    "id": 2135873,
+    "country": "AE",
+    "sunrise": 1797216957,
+    "sunset": 1797255047
+  },
+  "timezone": 14400,
+  "id": 292223,
+  "name": "Dubai",
+  "cod": 200
+}
