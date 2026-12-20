@@ -1,0 +1,48 @@
+{
+  "coord": {
+    "lon": 139.6917,
+    "lat": 35.6895
+  },
+  "weather": [
+    {
+      "id": 602,
+      "main": "Snow",
+      "description": "heavy snow",
+      "icon": "13n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 1.94,
+    "feels_like": -4.23,
+    "temp_min": 0.88,
+    "temp_max": 2.79,
+    "pressure": 1022,
+    "humidity": 93,
+    "sea_level": 1022,
+    "grnd_level": 1020
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 9.26,
+    "deg": 20
+  },
+  "snow": {
+    "1h": 5.62
+  },
+  "clouds": {
+    "all": 75
+  },
+  "dt": 1797765993,
+  "sys": {
+    "type": 2,
+    "id": 268395,
+    "country": "JP",
+    "sunrise": 1797716783,
+    "sunset": 1797751842
+  },
+  "timezone": 32400,
+  "id": 1850144,
+  "name": "Tokyo",
+  "cod": 200
+}
