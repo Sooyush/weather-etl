@@ -1,0 +1,49 @@
+{
+  "coord": {
+    "lon": 151.2073,
+    "lat": -33.8679
+  },
+  "weather": [
+    {
+      "id": 500,
+      "main": "Rain",
+      "description": "light rain",
+      "icon": "10n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 19.22,
+    "feels_like": 19.42,
+    "temp_min": 17.99,
+    "temp_max": 20.35,
+    "pressure": 1013,
+    "humidity": 85,
+    "sea_level": 1013,
+    "grnd_level": 1008
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 2.89,
+    "deg": 9,
+    "gust": 6.65
+  },
+  "rain": {
+    "1h": 0.13
+  },
+  "clouds": {
+    "all": 97
+  },
+  "dt": 1798287514,
+  "sys": {
+    "type": 2,
+    "id": 2091046,
+    "country": "AU",
+    "sunrise": 1798224198,
+    "sunset": 1798276043
+  },
+  "timezone": 39600,
+  "id": 2147714,
+  "name": "Sydney",
+  "cod": 200
+}
