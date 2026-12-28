@@ -1,0 +1,55 @@
+{
+  "coord": {
+    "lon": -74.006,
+    "lat": 40.7143
+  },
+  "weather": [
+    {
+      "id": 502,
+      "main": "Rain",
+      "description": "heavy intensity rain",
+      "icon": "10d"
+    },
+    {
+      "id": 701,
+      "main": "Mist",
+      "description": "mist",
+      "icon": "50d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 6.62,
+    "feels_like": 0.43,
+    "temp_min": 5.32,
+    "temp_max": 7.34,
+    "pressure": 1006,
+    "humidity": 94,
+    "sea_level": 1006,
+    "grnd_level": 1002
+  },
+  "visibility": 1609,
+  "wind": {
+    "speed": 16.54,
+    "deg": 302,
+    "gust": 19.67
+  },
+  "rain": {
+    "1h": 3.65
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1798471509,
+  "sys": {
+    "type": 2,
+    "id": 2111743,
+    "country": "US",
+    "sunrise": 1798460355,
+    "sunset": 1798493739
+  },
+  "timezone": -18000,
+  "id": 5128581,
+  "name": "New York",
+  "cod": 200
+}
