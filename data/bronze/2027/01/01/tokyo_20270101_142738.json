@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": 139.6917,
+    "lat": 35.6895
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 2.81,
+    "feels_like": -3.24,
+    "temp_min": 0.99,
+    "temp_max": 3.24,
+    "pressure": 1007,
+    "humidity": 47,
+    "sea_level": 1007,
+    "grnd_level": 1005
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 9.77,
+    "deg": 330
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1798813476,
+  "sys": {
+    "type": 2,
+    "id": 268395,
+    "country": "JP",
+    "sunrise": 1798753850,
+    "sunset": 1798789062
+  },
+  "timezone": 32400,
+  "id": 1850144,
+  "name": "Tokyo",
+  "cod": 200
+}
