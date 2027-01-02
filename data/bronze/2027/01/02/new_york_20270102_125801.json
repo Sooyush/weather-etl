@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": -74.006,
+    "lat": 40.7143
+  },
+  "weather": [
+    {
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 2.31,
+    "feels_like": -4.42,
+    "temp_min": 0.72,
+    "temp_max": 3.32,
+    "pressure": 1019,
+    "humidity": 67,
+    "sea_level": 1019,
+    "grnd_level": 1015
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 11.62,
+    "deg": 312,
+    "gust": 12.96
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1798894469,
+  "sys": {
+    "type": 2,
+    "id": 2037026,
+    "country": "US",
+    "sunrise": 1798892405,
+    "sunset": 1798925969
+  },
+  "timezone": -18000,
+  "id": 5128581,
+  "name": "New York",
+  "cod": 200
+}
